@@ -78,7 +78,7 @@ Privacy was a big one for me too. Developers are careful about being measured, a
 
 This one took me the longest to think through, and it's the part I'd most like people to challenge.
 
-To say how deep people go with AI, you need some kind of phases. But everyone defines them differently. GitHub has its own adoption phases, only for Copilot. Microsoft's Frontier Firm phases describe whole organisations, not people. JetBrains Research has levels of delegation per task, and GitLab has a maturity ladder for teams. Claude Code and Cursor give you usage data but no phases at all. And most companies use more than one tool.
+To say how deep people go with AI, you need some kind of phases. But everyone defines them differently. GitHub has its own adoption phases, only for GitHub Copilot. Microsoft's Frontier Firm phases describe whole organisations, not people. JetBrains Research has levels of delegation per task, and GitLab has a maturity ladder for teams. Claude Code and Cursor give you usage data but no phases at all. And most companies use more than one tool.
 
 So I tried to come up with one scale that works for any tool. It describes how much work a person hands to AI, not how skilled they are:
 
@@ -98,7 +98,7 @@ Is this the right split? I honestly don't know yet. It's my best attempt with wh
 
 ```
  Your computer                                  Your browser
- AI agent (Copilot or Claude Code)              Copilot Value Hub (static site)
+ AI agent (GitHub Copilot or Claude Code)              Copilot Value Hub (static site)
    + skill kit                                    checks each file
      ├─ AI Fluency CLI ──► fluency.json ──┐       calculates the KPIs in memory
      ├─ Azure DevOps / GitHub ──► delivery.csv ─┼──► four boards
@@ -135,7 +135,7 @@ It's a beta, and some things are simply not there yet:
 - **Nothing is saved in the browser.** Close the tab and your data is gone, so save your files.
 - **The usage export needs an admin.** GitHub's Copilot usage export comes from an organisation admin. A developer who wants their own rows has to ask for them.
 - **Delivery data comes from Azure DevOps and GitHub only.** No GitLab, Bitbucket or Jira yet.
-- **Copilot first.** Other AI tools aren't read yet (see below).
+- **GitHub Copilot first.** Other AI tools aren't read yet (see below).
 - **Some numbers are self-reported.** Time saved and how people feel come from their own answers, so they're labelled as estimates, and small teams are grouped together.
 - **English only** for now.
 
